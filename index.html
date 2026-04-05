@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yashi Parikh | AI Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      font-size: 40px;
+    }
+
+    .highlight {
+      color: #38bdf8;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: #000;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .about, .projects, .contact {
+      background: #1e293b;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    h3 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #020617;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Yashi Parikh</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Hi, I'm <span class="highlight">Yashi Parikh</span></h2>
+    <p>An AI Developer specializing in Generative AI, LLMs, and intelligent systems.</p>
+    <a href="#projects" class="btn">View Work</a>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h3>About Me</h3>
+  <p>
+    I am an AI Developer passionate about building intelligent applications using
+    Machine Learning, NLP, and Generative AI. I work with LLMs, RAG systems,
+    and scalable AI solutions.
+  </p>
+</section>
+
+<section id="projects" class="projects">
+  <h3>Projects</h3>
+  <div class="projects-grid">
+    
+    <div class="card">
+      <h4>RAG-based QA System</h4>
+      <p>Built a retrieval-augmented generation system using LangChain and vector DBs.</p>
+    </div>
+
+    <div class="card">
+      <h4>AI Chatbot</h4>
+      <p>Developed a conversational chatbot using OpenAI APIs with memory support.</p>
+    </div>
+
+    <div class="card">
+      <h4>Insurance Recommendation Engine</h4>
+      <p>ML-based system suggesting plans using demographic and behavioral data.</p>
+    </div>
+
+    <div class="card">
+      <h4>Prompt Version Manager</h4>
+      <p>Tool to manage and version prompts for LLM applications.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h3>Contact Me</h3>
+  <form onsubmit="handleSubmit(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>© 2026 Yashi Parikh | AI Developer</p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById("msg").innerText = "Message sent successfully!";
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href'))
+        .scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
